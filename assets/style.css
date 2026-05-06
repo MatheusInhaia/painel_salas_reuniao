@@ -1,0 +1,76 @@
+body {
+    /*background-image: url("/assets/background.jpg");*/
+    background-size: contain;       /* mantém a proporção da imagem */
+    background-position: center;    /* centraliza horizontal e verticalmente */
+    background-repeat: no-repeat;   /* não repete a imagem */
+    background-attachment: fixed;   /* mantém a imagem fixa ao rolar a página */
+    font-family: Arial, sans-serif;
+    min-height: 100vh;              /* garante que o body ocupe toda a altura da tela */
+    background-color: #151138; 
+}
+.fc-bg-white {
+    background-color: #151138 !important; /* Muda a cor do titulo do bloco (dia da semana)*/
+}
+
+.fc-timegrid-slot-label {
+    background-color: #151138 !important; /* Muda a cor das horas*/
+    color: rgb(255, 255, 255) !important; /* Muda a cor dos numeros das horas*/
+}
+.fc-timegrid-axis {
+    background-color:  #151138;
+}
+.fc-timegrid-label{
+    color: #151138;
+    height: 60px;
+    
+}
+.fc-timegrid-axis-frame {
+    display: none;
+}
+
+.fc-timegrid-divider {
+    display: none;
+}
+.fc-timegrid-axis-cushion {
+   display: none;
+}
+.fc-scrollgrid-section {
+    background-color: rgb(255, 255, 255) !important; /* Muda a cor das linha/colunas, mesnos as de data e hora*/
+    
+}
+.fc-daygrid-day {
+    display: none !important;
+}
+
+.fc-timegrid-now-indicator-line {
+    background-color: #ff3b30;
+    color: #b5fb27;
+    height: 2px;
+    
+    box-shadow: 0 0 6px rgba(255,59,48,0.8);
+}
+
+.fc-timegrid-now-indicator-arrow {
+    border-top-color: #ffff30;
+}
+.fc-timegrid-now-indicator-line::after {
+    content: "agora";
+    position: absolute;
+    right: 10px;
+    top: -10px;
+    background: #ff3b30;
+    color: white;
+    font-size: 10px;
+    padding: 4px 4px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+#clock{
+    font-family: 'Orbitron', monospace;
+}
+.fc .fc-timegrid-slot {
+    height: 26px;
+}
+.fc .fc-scrollgrid-sync-inner{
+    height: 20px;
+}
